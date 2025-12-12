@@ -1,0 +1,14 @@
+/*
+ * main.c
+ *
+ *  Created on: 11 Dec 2025
+ *      Author: tomas
+ */
+
+
+#include <stdio.h>
+
+int main(void) {
+    printf("Olá, PC!\n");
+    return 0;
+}

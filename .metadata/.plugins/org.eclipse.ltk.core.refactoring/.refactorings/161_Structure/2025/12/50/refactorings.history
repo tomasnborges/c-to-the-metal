@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;161_Structure/78_exercise_stdint.c&apos; to &apos;structure.c&apos;" description="Rename resource &apos;78_exercise_stdint.c&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="78_exercise_stdint.c" name="structure.c" stamp="1765485777912" updateReferences="true"/>
+</session>

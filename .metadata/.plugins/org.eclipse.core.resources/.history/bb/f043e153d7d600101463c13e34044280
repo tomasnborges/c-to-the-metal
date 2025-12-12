@@ -1,0 +1,25 @@
+/*
+ * main.c
+ *
+ *  Created on: 11 Dec 2025
+ *      Author: tomas
+ */
+//uintptr_t
+
+#include <stdio.h>
+#include <stdint.h>
+
+struct Packet {
+	uint8_t crc;
+	uint32_t status;
+	uint8_t payload;
+	uint16_t bat;
+};
+
+int main(void) {
+
+	printf("size of struct is %I64lu", sizeof(struct Packet));
+
+	return 0;
+
+}
